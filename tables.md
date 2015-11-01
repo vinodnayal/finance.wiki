@@ -39,5 +39,15 @@ monthly,quarterly,yearly level , performance can be calculated by joining with l
 last - price at specific interval
 table name : perf_returns
 
+technical_symbol 
+
+technicals of all symbols are present in this table
+
+beta
+rsi
+
+
+
+
 
 
