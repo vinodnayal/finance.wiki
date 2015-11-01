@@ -35,5 +35,9 @@ XLP	Consumer stp.	3
 XLY	Consumer Dis.	7
 
 -- performance returns across diff time period , it contains prices at
-monthly,quarterly,yearly level
+monthly,quarterly,yearly level , performance can be calculated by joining with live_symbol 
+last - price at specific interval
 table name : perf_returns
+
+
+
