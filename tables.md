@@ -20,7 +20,7 @@ notable_moves_types - all notable moves , they are sub list of alert_types .
 trendtype - trend like short term medium and long term
 
 
-
+spy_technical : technical details aggregated for spy 500 symbols
 
 
 
