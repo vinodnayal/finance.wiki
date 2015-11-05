@@ -14,6 +14,8 @@ synopsis_symbol
 technicals_symbol
 alert_types has mapping to notable moves ... notable_id it has show field for what needs to be shown in chart UI
 
+what is market_sign,industry_perf,indicators used for
+
 
 ---------------------
 
