@@ -22,5 +22,7 @@ trendtype - trend like short term medium and long term
 
 spy_technical : technical details aggregated for spy 500 symbols
 
+historicaldates : for historical dates like today tomorrow , 5 days back quarterly etc dates
+
 
 
