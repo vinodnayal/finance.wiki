@@ -9,6 +9,8 @@ All signs will be like following
 <br/><br/>
 <br/>
  --------------table changes
+ -------------- -------------- -------------- -------------- -------------- -------------- --------------
+
 synopsis_symbol
 technicals_symbol
 alerts_history for alert_symbol_history
