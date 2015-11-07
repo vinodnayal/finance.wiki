@@ -1,0 +1,1 @@
+macd_trend in technical_symbol
